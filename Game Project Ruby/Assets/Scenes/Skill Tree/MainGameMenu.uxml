@@ -1,0 +1,23 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/BaseStyle.uss?fileID=7433441132597879392&amp;guid=a7b92a4a841c72e4d861349a64a932e2&amp;type=3#BaseStyle"/>
+    <ui:VisualElement name="Wrapper" style="flex-grow: 1;">
+        <ui:VisualElement name="UpgradeMenu" class="visualelement" style="flex-grow: 1;">
+            <ui:Label text="XXX" name="SelectedItem" class="label"/>
+            <ui:Label text="XXX" name="UpgradeDescription" class="label"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="TijdsLimiet" class="visualelement" style="flex-grow: 1;">
+            <ui:Label text="Tijdslimiet:&#10;" name="Timer" class="label"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="GeldInformatie" class="visualelement" style="flex-grow: 1;">
+            <ui:Label text="Geld: XXX.XXX.XXX" name="Geld" class="label"/>
+            <ui:Label text="Waarde Bedrijf: XXX.XXX.XXX" name="WaardeBedrijf" class="label"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="DagInkomsten" class="visualelement" style="flex-grow: 1;">
+            <ui:Label text="In komsten per dag: " name="InKomstenPerDag" class="label"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="Buttons" class="visualelement" style="right: 0%; bottom: 0%; width: 60%; height: 20%;">
+            <ui:Button text="Bedrijfsinformatie" name="Bedrijfinformatie" class="button"/>
+            <ui:Button text="AI upgrades" name="AIUpgrades" class="button"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
