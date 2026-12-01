@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/BaseStyle.uss?fileID=7433441132597879392&amp;guid=a7b92a4a841c72e4d861349a64a932e2&amp;type=3#BaseStyle"/>
+    <ui:VisualElement name="MainMenuVE" style="flex-grow: 1;">
+        <ui:Button text="Main Menu" name="MenuButton" class="button" style="width: 40%; height: 14%; position: absolute; top: 15%; right: auto; align-content: center; align-self: center; justify-content: center; -unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;); font-size: 64px;"/>
+        <ui:Button text="Start&#10;" name="StartButton" class="button" style="top: 40%; width: 32%; align-content: center; align-self: center; height: 10%; -unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;); font-size: 42px;"/>
+        <ui:Button text="Settings" name="SettingsButton" class="button" style="top: 55%; width: 32%; height: 10%; align-self: center; position: absolute; font-size: 42px; -unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;);"/>
+        <ui:Button text="Exit" name="ExitButton" class="button" style="top: 70%; width: 32%; height: 10%; align-self: center; position: absolute; font-size: 42px; -unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;);"/>
+    </ui:VisualElement>
+</ui:UXML>
