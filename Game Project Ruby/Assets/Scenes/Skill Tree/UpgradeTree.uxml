@@ -1,0 +1,30 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UpgradeTree.uss?fileID=7433441132597879392&amp;guid=cfb5d244a5334ea46a53eda0a059bdf7&amp;type=3#UpgradeTree"/>
+    <ui:VisualElement name="Wrapper" style="position: absolute; left: 8640px; top: 5400px; width: 1920px; height: 1080px; align-content: auto; justify-content: center; background-color: rgba(0, 0, 0, 0); align-items: center; align-self: center;">
+        <ui:Label text="" name="LinePath1" focusable="false" style="background-color: rgb(255, 255, 255); bottom: 50%; position: absolute; overflow: visible; opacity: 1; height: 75%; width: 10px;"/>
+        <ui:Label text="" name="LinePath2" focusable="false" style="background-color: rgb(255, 255, 255); bottom: auto; position: absolute; overflow: visible; opacity: 1; height: 10px; left: 50%; width: 37.5%;"/>
+        <ui:Label text="" name="LinePath3" focusable="false" style="background-color: rgb(255, 255, 255); bottom: auto; position: absolute; overflow: visible; opacity: 1; height: 75%; top: 50%; width: 10px;"/>
+        <ui:Label text="" name="LinePath4" focusable="false" style="background-color: rgb(255, 255, 255); bottom: auto; position: absolute; overflow: visible; opacity: 1; height: 10px; left: auto; width: 37.5%; right: 50%;"/>
+        <ui:Button text="Start" name="Start" class="button" style="align-self: center;"/>
+        <ui:Button text="1-1" name="Path1-1" class="button" style="align-self: center; left: auto; top: auto; bottom: 60%;"/>
+        <ui:Button text="1-2" name="Path1-2" class="button" style="align-self: center; left: auto; top: auto; bottom: 75%;"/>
+        <ui:Button text="1-3" name="Path1-3" class="button" style="align-self: center; left: auto; top: auto; bottom: 90%;"/>
+        <ui:Button text="1-4" name="Path1-4" class="button" style="align-self: center; left: auto; top: auto; bottom: 105%;"/>
+        <ui:Button text="1-5" name="Path1-5" class="button" style="align-self: center; left: auto; top: auto; bottom: 120%;"/>
+        <ui:Button text="2-1" name="Path2-1" class="button" style="align-self: center; left: 55%; top: auto; bottom: auto; right: auto;"/>
+        <ui:Button text="2-2" name="Path2-2" class="button" style="align-self: center; left: 62.5%; top: auto; bottom: auto; right: auto;"/>
+        <ui:Button text="2-3" name="Path2-3" class="button" style="align-self: center; left: 70%; top: auto; bottom: auto; right: auto;"/>
+        <ui:Button text="2-4" name="Path2-4" class="button" style="align-self: center; left: 77.5%; top: auto; bottom: auto; right: auto;"/>
+        <ui:Button text="2-5" name="Path2-5" class="button" style="align-self: center; left: 85%; top: auto; bottom: auto; right: auto;"/>
+        <ui:Button text="3-1" name="Path3-1" class="button" style="align-self: center; left: auto; top: 60%; bottom: auto;"/>
+        <ui:Button text="3-2" name="Path3-2" class="button" style="align-self: center; left: auto; top: 75%; bottom: auto;"/>
+        <ui:Button text="3-3" name="Path3-3" class="button" style="align-self: center; left: auto; top: 90%; bottom: auto;"/>
+        <ui:Button text="3-4" name="Path3-4" class="button" style="align-self: center; left: auto; top: 105%; bottom: auto;"/>
+        <ui:Button text="3-5" name="Path3-5" class="button" style="align-self: center; left: auto; top: 120%; bottom: auto;"/>
+        <ui:Button text="4-1" name="Path4-1" class="button" style="align-self: center; left: auto; top: auto; bottom: auto; right: 55%;"/>
+        <ui:Button text="4-2" name="Path4-2" class="button" style="align-self: center; left: auto; top: auto; bottom: auto; right: 62.5%;"/>
+        <ui:Button text="4-3" name="Path4-3" class="button" style="align-self: center; left: auto; top: auto; bottom: auto; right: 70%;"/>
+        <ui:Button text="4-4" name="Path4-4" class="button" style="align-self: center; left: auto; top: auto; bottom: auto; right: 77.5%;"/>
+        <ui:Button text="4-5" name="Path4-5" class="button" style="align-self: center; left: auto; top: auto; bottom: auto; right: 85%;"/>
+    </ui:VisualElement>
+</ui:UXML>
