@@ -1,0 +1,10 @@
+using UnityEngine;
+
+[CreateAssetMenu(fileName = "Waardes", menuName = "Bedrijfsinformatie")]
+public class Bedrijfsinformatie : ScriptableObject
+{
+    public int aantalKlanten;
+    public int kostenKlanten;
+    public int aantalMedewerkers;
+    public int kostenMedewerkers;
+}
