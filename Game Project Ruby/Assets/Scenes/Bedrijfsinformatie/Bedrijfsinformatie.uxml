@@ -1,0 +1,43 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/label.uss?fileID=7433441132597879392&amp;guid=a7b92a4a841c72e4d861349a64a932e2&amp;type=3#label"/>
+    <ui:VisualElement name="Wrapper" style="flex-grow: 1; background-color: rgb(0, 0, 0);">
+        <ui:Label text="Bedrijfsinformatie" name="Bedrijfsinformatie" class="label" style="position: absolute; width: 90%; height: 15%; font-size: 48px; -unity-font-style: normal; -unity-text-align: middle-center;"/>
+        <ui:VisualElement name="Left" class="visualelement" style="flex-grow: 1; width: 50%; align-self: flex-start; bottom: 0%; height: 85%; border-right-color: rgb(255, 255, 255); border-right-width: 5px;">
+            <ui:Label text="Aantal Klanten" name="AantalKlanten" class="label informatie" style="position: absolute; top: 10%; left: 15%; width: 20%; height: 8%; -unity-text-align: middle-center; font-size: 18px;"/>
+            <ui:Label text="XXX.XXX.XXX" name="AantalKlantenGetal" class="label" style="position: absolute; top: 20%; left: 10%; -unity-text-align: middle-center; width: 30%; height: 12%;"/>
+            <ui:Label text="Inkomsten Per Klant" name="InkomstenPerKlant" class="label" style="position: absolute; top: 10%; left: auto; right: 15%; -unity-text-align: middle-center; height: 8%; width: 20%; white-space: normal; font-size: 18px;"/>
+            <ui:Label text="$XXX.XXX.XXX" name="InkomstenPerKlantGetal" class="label" style="position: absolute; top: 20%; left: auto; right: 10%; -unity-text-align: middle-center; width: 30%; height: 12%;"/>
+            <ui:Label text="Aantal Medewerkers" name="AantalMedewerkers" class="label" style="position: absolute; left: 15%; -unity-text-align: middle-center; white-space: normal; top: 40%; width: 20%; height: 8%; font-size: 18px;"/>
+            <ui:Label text="XXX.XXX.XXX" name="AantalMedewerkersGetal" class="label" style="position: absolute; left: 10%; -unity-text-align: middle-center; width: 30%; height: 12%; top: 50%;"/>
+            <ui:Label text="Kosten Per Medewerker" name="KostenPerMedewerker" class="label" style="position: absolute; right: 15%; -unity-text-align: middle-center; white-space: normal; height: 8%; width: 20%; top: 40%; font-size: 18px;"/>
+            <ui:Label text="$XXX.XXX.XXX" name="KostenPerMedewerkerGetal" enable-rich-text="false" class="label" style="right: 10%; position: absolute; -unity-text-align: middle-center; width: 30%; height: 12%; top: 50%;"/>
+            <ui:Label text="... van de ... upgrades gekocht" name="UpgradesGekocht" class="label" style="position: absolute; bottom: 20%; -unity-text-align: middle-center; white-space: normal; width: 80%; height: 10%;"/>
+            <ui:VisualElement name="ProgressBar" style="flex-grow: 1; position: absolute; bottom: 10%; height: 8%; width: 80%; background-color: rgb(255, 255, 255); border-top-right-radius: 25px; border-top-left-radius: 25px; border-bottom-right-radius: 25px; border-bottom-left-radius: 25px;">
+                <ui:VisualElement name="ProgressBarFiller" style="flex-grow: 1; border-top-left-radius: 25px; border-top-right-radius: 25px; border-bottom-right-radius: 25px; border-bottom-left-radius: 25px; background-color: rgb(2, 157, 2); left: 0%; width: 50%;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="Right" class="visualelement" style="flex-grow: 1; width: 50%; align-self: flex-end; bottom: 0%; height: 85%; border-left-width: 5px; border-left-color: rgb(255, 255, 255);">
+            <ui:VisualElement name="BedrijfsInformatie" style="flex-grow: 1; position: absolute; width: 100%; height: 25%; top: 0%; border-bottom-width: 5px; border-bottom-color: rgb(255, 255, 255); left: auto;">
+                <ui:Label text="Bedrijf B.V." name="BedrijfNaam" class="label informatie" style="position: absolute; top: 5%; left: auto; width: 70%; height: 45%; -unity-text-align: middle-center; font-size: 48px;"/>
+                <ui:Label text="Waarde bedrijf:&#10;XXX.XXX.XXX" name="WaardeBedrijf" class="label informatie" style="position: absolute; top: 55%; left: auto; width: 50%; height: 35%; -unity-text-align: middle-center; font-size: 32px;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="EventInformatie" style="flex-grow: 1; position: absolute; width: 65%; height: 60%; top: 25%; border-bottom-width: 5px; border-bottom-color: rgb(255, 255, 255); left: 0%; border-top-width: 5px; border-top-color: rgb(255, 255, 255); border-right-width: 5px; border-right-color: rgb(255, 255, 255);">
+                <ui:Label text="...% kans voor goed AI event" name="EventGoedAI" class="label informatie" style="position: absolute; top: 5%; left: 10%; width: 35%; height: 20%; -unity-text-align: middle-center; font-size: 24px; white-space: normal;"/>
+                <ui:Label text="...% kans voor goed algemeen event" name="EventGoedAlgemeen" class="label informatie" style="position: absolute; top: 5%; left: auto; width: 35%; height: 20%; -unity-text-align: middle-center; font-size: 24px; white-space: normal; right: 10%;"/>
+                <ui:Label text="...% kans voor neutraal AI event" name="EventNeutraalAI" class="label informatie" style="position: absolute; top: 40%; left: 10%; width: 35%; height: 20%; -unity-text-align: middle-center; font-size: 24px; white-space: normal;"/>
+                <ui:Label text="...% kans voor neutraal algemeen event" name="EventNeutraalAlgemeen" class="label informatie" style="position: absolute; top: 40%; left: auto; width: 35%; height: 20%; -unity-text-align: middle-center; font-size: 24px; white-space: normal; right: 10%;"/>
+                <ui:Label text="...% kans voor slecht AI event" name="EventSlechtAI" class="label informatie" style="position: absolute; top: 75%; left: 10%; width: 35%; height: 20%; -unity-text-align: middle-center; font-size: 24px; white-space: normal;"/>
+                <ui:Label text="...% kans voor slecht algemeen event" name="EventSlechtAlgemeen" class="label informatie" style="position: absolute; top: 75%; left: auto; width: 35%; height: 20%; -unity-text-align: middle-center; font-size: 24px; white-space: normal; right: 10%;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="EventStats" style="flex-grow: 1; position: absolute; width: 35%; height: 60%; top: 25%; border-bottom-width: 5px; border-bottom-color: rgb(255, 255, 255); left: auto; border-top-width: 5px; border-top-color: rgb(255, 255, 255); right: 0%; border-left-width: 5px; border-left-color: rgb(255, 255, 255);">
+                <ui:Label text="...% kans voor goed event" name="EventGoed" class="label informatie" style="position: absolute; top: 5%; left: auto; width: 70%; height: 20%; -unity-text-align: middle-center; font-size: 24px; white-space: normal;"/>
+                <ui:Label text="...% kans voor neutraal event" name="EventNeutraal" class="label informatie" style="position: absolute; top: 40%; left: auto; width: 70%; height: 20%; -unity-text-align: middle-center; font-size: 24px; white-space: normal;"/>
+                <ui:Label text="...% kans voor slecht event" name="EventSlecht" class="label informatie" style="position: absolute; top: 75%; left: auto; width: 70%; height: 20%; -unity-text-align: middle-center; font-size: 24px; white-space: normal;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="TerugKnoppen" style="flex-grow: 1; position: absolute; width: 100%; height: 15%; top: auto; border-bottom-width: 0; border-bottom-color: rgba(0, 0, 0, 0); left: auto; border-top-width: 5px; border-top-color: rgb(255, 255, 255); bottom: 0%; justify-content: center;">
+                <ui:Button text="Bedrijfs informatie" name="BedrijfsInformatie" class="button" style="width: 42%; height: 60%; left: 7%; position: absolute;"/>
+                <ui:Button text="AI upgrades&#10;" name="AIUpgrades" class="button" style="width: 42%; height: 60%; left: auto; position: absolute; right: 5%;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
