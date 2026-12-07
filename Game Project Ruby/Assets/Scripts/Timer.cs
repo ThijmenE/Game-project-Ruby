@@ -4,11 +4,11 @@ using UnityEngine.UIElements;
 
 public class Timer : MonoBehaviour
 {
-    [SerializeField] private float remainingTime = 60f;
+    [SerializeField] private float remainingTime;
 
     private Label timerLabel;
 
-    public bool isGamePaused = false;
+    public bool isGamePaused;
 
     void Awake()
     {
@@ -33,7 +33,7 @@ public class Timer : MonoBehaviour
             {
                 remainingTime = 0;
                 timerLabel.style.color = Color.red;
-                SceneManager.LoadScene("WinScene");
+                SceneManager.LoadScene("Winscreen");
             }
 
             int minutes = Mathf.FloorToInt(remainingTime / 60);
