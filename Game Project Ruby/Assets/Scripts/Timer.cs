@@ -2,17 +2,23 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
+[RequireComponent(typeof(Berekeningen), typeof(UIDocument))]
 public class Timer : MonoBehaviour
 {
+    private Berekeningen berekeningen;
     [SerializeField] private float remainingTime;
+    [SerializeField] private float inkomstenTime;
+    public float tijdTussenInkomst = 15f;
 
     private Label timerLabel;
 
     public bool isGamePaused;
 
-    void Awake()
+    private void Awake()
     {
         var uiDoc = GetComponent<UIDocument>();
+        berekeningen = GetComponent<Berekeningen>();
+        inkomstenTime = tijdTussenInkomst;
 
         timerLabel = uiDoc.rootVisualElement.Q<Label>("timer-label");
 
@@ -21,26 +27,48 @@ public class Timer : MonoBehaviour
             Debug.LogError("Label 'timer-label' niet gevonden! Controleer de naam in UI Builder.");
         }
     }
-    void Update()
+    private void Update()
     {
-        if (isGamePaused == false)
+        if (!isGamePaused)
         {
-            if (remainingTime > 0)
-            {
-                remainingTime -= Time.deltaTime;
-            }
-            else if (remainingTime < 0)
-            {
-                remainingTime = 0;
-                timerLabel.style.color = Color.red;
-                SceneManager.LoadScene("Winscreen");
-            }
+            MainTimer();
+            InkomstTimer();
+        }
+    }
 
-            int minutes = Mathf.FloorToInt(remainingTime / 60);
-            int seconds = Mathf.FloorToInt(remainingTime % 60);
+    private void MainTimer()
+    {
+        if (remainingTime >= 0)
+        {
+            remainingTime -= Time.deltaTime;
+        }
+        else if (remainingTime <= 0)
+        {
+            remainingTime = 0;
+            timerLabel.style.color = Color.red;
+            SceneManager.LoadScene("Winscreen");
+        }
 
-            if (timerLabel != null)
-                timerLabel.text = string.Format("{0:00}:{1:00}", minutes, seconds);
+        int minutes = Mathf.FloorToInt(remainingTime / 60);
+        int seconds = Mathf.FloorToInt(remainingTime % 60);
+
+        if (timerLabel != null)
+            timerLabel.text = string.Format("{0:00}:{1:00}", minutes, seconds);
+    }
+
+    private void InkomstTimer()
+    {
+        if (tijdTussenInkomst <= 0)
+        {
+            Debug.LogError("Tijd Tussen Inkomst must be greater than zero.", this);
+            return;
+        }
+
+        inkomstenTime -= Time.deltaTime;
+        if (inkomstenTime <= 0)
+        {
+            inkomstenTime = tijdTussenInkomst;
+            berekeningen.InkomstenPerDag();
         }
     }
 }

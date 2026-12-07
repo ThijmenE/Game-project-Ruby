@@ -442,6 +442,7 @@ GameObject:
   - component: {fileID: 2064849294}
   - component: {fileID: 2064849295}
   - component: {fileID: 2064849298}
+  - component: {fileID: 2064849299}
   m_Layer: 5
   m_Name: Game UI
   m_TagString: Untagged
@@ -516,7 +517,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
   remainingTime: 600
-  isGamePaused: 1
+  inkomstenTime: 0
+  tijdTussenInkomst: 5
+  isGamePaused: 0
 --- !u!114 &2064849297
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -554,6 +557,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AIUpgradesDisplay
   uxmlAsset: {fileID: 9197481963319205126, guid: d6e411606a7364f478d9020247fe6f6f, type: 3}
   AIUpgrades: {fileID: 11400000, guid: d8b596e4a07d57e4ba5154767b924386, type: 2}
+--- !u!114 &2064849299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2064849292}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 371b48d9cf2a3ad4c9eaea3634972b07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Berekeningen
+  AIUpgrades: {fileID: 11400000, guid: d8b596e4a07d57e4ba5154767b924386, type: 2}
+  bedrijfsinformatie: {fileID: 11400000, guid: 2462c9d1205c2da4b93a8d5e006b12f6, type: 2}
+  upgrade: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

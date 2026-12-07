@@ -18,6 +18,10 @@ public class AIUpgradesDisplay : MonoBehaviour
         geld = geldInformatie.Q<Label>("Geld");
         waardeBedrijf = geldInformatie.Q<Label>("WaardeBedrijf");
         inkomstenPerDag = geldInformatie.Q<Label>("InkomstenPerDag");
+
+        AIUpgrades.geld = 0;
+        AIUpgrades.waardeBedrijf = 0;
+        AIUpgrades.inkomstenPerDag = 0;
     }
 
     void Update()
