@@ -197,6 +197,7 @@ GameObject:
   m_Component:
   - component: {fileID: 479190844}
   - component: {fileID: 479190843}
+  - component: {fileID: 479190846}
   - component: {fileID: 479190845}
   m_Layer: 5
   m_Name: Game UI
@@ -244,6 +245,20 @@ Transform:
   m_Father: {fileID: 946821347}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &479190845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 479190841}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb5573e3a9c151646aa79ce88088400c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeDisplay
+  uxmlAsset: {fileID: 9197481963319205126, guid: d6e411606a7364f478d9020247fe6f6f, type: 3}
+  upgrade: {fileID: 11400000, guid: 3171190b31fcd6542b464d04656c8daf, type: 2}
+--- !u!114 &479190846
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
