@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6485d5a9c7532d742a3b89011e54dcf9, type: 3}
   m_Name: AI Upgrades
   m_EditorClassIdentifier: Assembly-CSharp::Geld
-  geld: 125
+  geld: 0
   waardeBedrijf: 0
-  inkomstenPerDag: 50
+  inkomstenPerDag: 0

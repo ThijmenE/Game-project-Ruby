@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 1260807220}
   - component: {fileID: 1260807219}
   - component: {fileID: 1260807221}
+  - component: {fileID: 1260807222}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -187,6 +188,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6ea29c91c3da2f04fadf74202feaee05, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuReturn
+--- !u!114 &1260807222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1260807218}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2088f94a45f7d0b4593e0efdcaa49b33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Winscreen
+  aIUpgrades: {fileID: 11400000, guid: d8b596e4a07d57e4ba5154767b924386, type: 2}
+  winUIDocument: {fileID: 1260807219}
 --- !u!1 &1590942126
 GameObject:
   m_ObjectHideFlags: 0
