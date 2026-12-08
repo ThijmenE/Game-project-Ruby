@@ -2,10 +2,11 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
-[RequireComponent(typeof(Berekeningen), typeof(UIDocument))]
 public class Timer : MonoBehaviour
 {
-    private Berekeningen berekeningen;
+    
+    public Bedrijfsinformatie bedrijfsinformatie;
+    public AIUpgrades AIUpgrades;
     [SerializeField] private float remainingTime;
     [SerializeField] private float inkomstenTime;
     public float tijdTussenInkomst = 15f;
@@ -17,7 +18,6 @@ public class Timer : MonoBehaviour
     private void Awake()
     {
         var uiDoc = GetComponent<UIDocument>();
-        berekeningen = GetComponent<Berekeningen>();
         inkomstenTime = tijdTussenInkomst;
 
         timerLabel = uiDoc.rootVisualElement.Q<Label>("timer-label");
@@ -68,7 +68,10 @@ public class Timer : MonoBehaviour
         if (inkomstenTime <= 0)
         {
             inkomstenTime = tijdTussenInkomst;
-            berekeningen.InkomstenPerDag();
+
+            int inkomsten = bedrijfsinformatie.aantalKlanten * bedrijfsinformatie.kostenKlanten;
+            AIUpgrades.inkomstenPerDag = inkomsten;
+            AIUpgrades.geld += inkomsten;
         }
     }
 }

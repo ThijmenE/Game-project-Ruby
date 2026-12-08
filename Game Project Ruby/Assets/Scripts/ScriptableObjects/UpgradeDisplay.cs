@@ -22,9 +22,21 @@ public class UpgradeDisplay : MonoBehaviour
 
     [Header("Huidige Selectie")]
     public Upgrade upgrade;
+    public AIUpgrades AIUpgrades;
 
     [Header("Alle Upgrades")]
     public UpgradeKnop[] alleUpgrades;
+
+    private void Awake()
+    {
+        foreach (UpgradeKnop item in alleUpgrades)
+        {
+            if (item.upgradeData != null)
+            {
+                item.upgradeData.gekocht = false;
+            }
+        }
+    }
 
     private void Start()
     {
@@ -45,7 +57,7 @@ public class UpgradeDisplay : MonoBehaviour
 
         if (koopKnop != null)
         {
-            koopKnop.clicked += KoopGeselecteerdeUpgrade;
+            koopKnop.clicked += KoopUpgrade;
         }
 
         foreach (UpgradeKnop item in alleUpgrades)
@@ -79,10 +91,23 @@ public class UpgradeDisplay : MonoBehaviour
         if (upgradePrijs != null) upgradePrijs.text = upgrade.prijs.ToString();
     }
 
-    private void KoopGeselecteerdeUpgrade()
+    public void KoopUpgrade()
     {
-        if (upgrade == null) return;
-        Debug.Log("Gekocht: " + upgrade.naam + " voor " + upgrade.prijs);
+        if (AIUpgrades.geld >= upgrade.prijs && upgrade.gekocht == false)
+        {
+            AIUpgrades.geld -= upgrade.prijs;
+            Debug.Log("Gekocht: " + upgrade.naam + " voor " + upgrade.prijs);
+            upgrade.gekocht = true;
+        }
+        else if (upgrade.gekocht == true)
+        {
+            Debug.Log("je hebt dit al gekocht");
+        }
+        else if (AIUpgrades.geld <= upgrade.prijs)
+        {
+            int teWeinig = upgrade.prijs - AIUpgrades.geld;
+            Debug.Log("kan " + upgrade.naam + " niet betalen omdat je " + teWeinig + " geld mist.");
+        }
 
     }
 }
