@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UIElements;
 
-public class DragMove : MonoBehaviour //REWRITE THIS SCRIPT LATER, ALL AI
+public class DragMove : MonoBehaviour
 {
     private VisualElement viewport;
     private VisualElement wrapper;

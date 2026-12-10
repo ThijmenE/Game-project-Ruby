@@ -11,10 +11,8 @@
             <ui:Label text="XXX.XXX.XXX" name="AantalMedewerkersGetal" class="label" style="position: absolute; left: 10%; -unity-text-align: middle-center; width: 30%; height: 12%; top: 50%; font-size: 24px;"/>
             <ui:Label text="Kosten Per Medewerker" name="KostenPerMedewerker" class="label" style="position: absolute; right: 15%; -unity-text-align: middle-center; white-space: normal; height: 8%; width: 20%; top: 40%; font-size: 18px;"/>
             <ui:Label text="$XXX.XXX.XXX" name="KostenPerMedewerkerGetal" enable-rich-text="false" class="label" style="right: 10%; position: absolute; -unity-text-align: middle-center; width: 30%; height: 12%; top: 50%; font-size: 24px;"/>
-            <ui:Label text="... van de ... upgrades gekocht" name="UpgradesGekocht" class="label" style="position: absolute; bottom: 20%; -unity-text-align: middle-center; white-space: normal; width: 80%; height: 10%; font-size: 24px;"/>
-            <ui:VisualElement name="ProgressBar" style="flex-grow: 1; position: absolute; bottom: 10%; height: 8%; width: 80%; background-color: rgb(255, 255, 255); border-top-right-radius: 25px; border-top-left-radius: 25px; border-bottom-right-radius: 25px; border-bottom-left-radius: 25px;">
-                <ui:VisualElement name="ProgressBarFiller" style="flex-grow: 1; border-top-left-radius: 25px; border-top-right-radius: 25px; border-bottom-right-radius: 25px; border-bottom-left-radius: 25px; background-color: rgb(2, 157, 2); left: 0%; width: 50%;"/>
-            </ui:VisualElement>
+            <ui:Label text="Klanten per medewerker" name="KlantenPerMedewerker" class="label" style="position: absolute; bottom: 22%; -unity-text-align: middle-center; white-space: normal; width: 20%; height: 8%; font-size: 18px; left: 15%;"/>
+            <ui:Label text="XXX.XXX.XXX" name="KlantenPerMedewerkerGetal" class="label" style="position: absolute; bottom: 8%; -unity-text-align: middle-center; white-space: normal; width: 30%; height: 12%; font-size: 24px; left: 10%;"/>
         </ui:VisualElement>
         <ui:VisualElement name="Right" class="visualelement" style="flex-grow: 1; width: 50%; align-self: flex-end; bottom: 0%; height: 85%; border-left-width: 5px; border-left-color: rgb(255, 255, 255);">
             <ui:VisualElement name="BedrijfsInformatie" style="flex-grow: 1; position: absolute; width: 100%; height: 25%; top: 0%; border-bottom-width: 5px; border-bottom-color: rgb(255, 255, 255); left: auto;">

@@ -14,5 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Bedrijfsinformatie
   aantalKlanten: 5
   kostenKlanten: 5
-  aantalMedewerkers: 0
+  aantalMedewerkers: 1
   kostenMedewerkers: 0
+  klantenPerMedewerker: 3

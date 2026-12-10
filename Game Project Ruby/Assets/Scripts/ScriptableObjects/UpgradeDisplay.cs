@@ -19,6 +19,7 @@ public class UpgradeDisplay : MonoBehaviour
     private Label upgradeBeschrijving;
     private Label upgradePrijs;
     private Button koopKnop;
+    private KoopCheck koopCheck;
 
     [Header("Huidige Selectie")]
     public Upgrade upgrade;
@@ -29,6 +30,8 @@ public class UpgradeDisplay : MonoBehaviour
 
     private void Awake()
     {
+        koopCheck = GetComponent<KoopCheck>();
+
         foreach (UpgradeKnop item in alleUpgrades)
         {
             if (item.upgradeData != null)
@@ -40,12 +43,6 @@ public class UpgradeDisplay : MonoBehaviour
 
     private void Start()
     {
-        if (upgradeTreeDocument == null || gameUIDocument == null)
-        {
-            Debug.LogError("Sleep zowel het 'Upgrade Tree' als het 'Game UI' object in de Inspector!");
-            return;
-        }
-
         VisualElement treeRoot = upgradeTreeDocument.rootVisualElement;
         VisualElement gameUIRoot = gameUIDocument.rootVisualElement;
 
@@ -70,10 +67,6 @@ public class UpgradeDisplay : MonoBehaviour
                 Upgrade gekozenData = item.upgradeData;
                 pathKnop.clicked += () => OpenUpgrade(gekozenData);
             }
-            else
-            {
-                Debug.LogWarning("Knop niet gevonden in Upgrade Tree: " + item.buttonNaam);
-            }
         }
     }
 
@@ -88,26 +81,46 @@ public class UpgradeDisplay : MonoBehaviour
 
         if (upgradeNaam != null) upgradeNaam.text = upgrade.naam;
         if (upgradeBeschrijving != null) upgradeBeschrijving.text = upgrade.beschrijving;
-        if (upgradePrijs != null) upgradePrijs.text = upgrade.prijs.ToString();
+        UpdateUpgradePrijs();
     }
 
     public void KoopUpgrade()
     {
+        if (upgrade == null)
+            return;
+
+        if (koopCheck != null && !koopCheck.CanBuyUpgrade(upgrade))
+            return;
+
         if (AIUpgrades.geld >= upgrade.prijs && upgrade.gekocht == false)
         {
             AIUpgrades.geld -= upgrade.prijs;
-            Debug.Log("Gekocht: " + upgrade.naam + " voor " + upgrade.prijs);
             upgrade.gekocht = true;
+            UpdateUpgradePrijs();
         }
         else if (upgrade.gekocht == true)
         {
-            Debug.Log("je hebt dit al gekocht");
+            UpdateUpgradePrijs();
         }
-        else if (AIUpgrades.geld <= upgrade.prijs)
+        else
         {
             int teWeinig = upgrade.prijs - AIUpgrades.geld;
-            Debug.Log("kan " + upgrade.naam + " niet betalen omdat je " + teWeinig + " geld mist.");
+            upgradePrijs.text = $"je mist nog {teWeinig}";
         }
+    }
 
+    private void UpdateUpgradePrijs()
+    {
+        if (upgradePrijs == null || upgrade == null)
+            return;
+
+        if (upgrade.gekocht)
+        {
+            upgradePrijs.text = "gekocht";
+        }
+        else
+        {
+            upgradePrijs.text = upgrade.prijs.ToString();
+        }
     }
 }

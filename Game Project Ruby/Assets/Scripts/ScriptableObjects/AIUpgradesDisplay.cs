@@ -3,13 +3,14 @@ using UnityEngine.UIElements;
 
 public class AIUpgradesDisplay : MonoBehaviour
 {
+    public Bedrijfsinformatie bedrijfsinformatie;
+    public AIUpgrades AIUpgrades;
     public VisualTreeAsset uxmlAsset;
 
     private Label geld;
     private Label waardeBedrijf;
     private Label inkomstenPerDag;
 
-    public AIUpgrades AIUpgrades;
 
     void Awake()
     {
@@ -29,5 +30,7 @@ public class AIUpgradesDisplay : MonoBehaviour
         geld.text = "Geld: " + AIUpgrades.geld.ToString();
         waardeBedrijf.text = "Waarde bedrijf: " + AIUpgrades.waardeBedrijf.ToString();
         inkomstenPerDag.text = "Inkomsten per dag: " + AIUpgrades.inkomstenPerDag.ToString();
+
+        bedrijfsinformatie.aantalMedewerkers = bedrijfsinformatie.aantalKlanten / Mathf.CeilToInt(bedrijfsinformatie.klantenPerMedewerker);
     }
 }

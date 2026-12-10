@@ -7,4 +7,5 @@ public class Bedrijfsinformatie : ScriptableObject
     public int kostenKlanten;
     public int aantalMedewerkers;
     public int kostenMedewerkers;
+    public int klantenPerMedewerker;
 }

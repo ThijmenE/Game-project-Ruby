@@ -442,6 +442,7 @@ GameObject:
   - component: {fileID: 2064849294}
   - component: {fileID: 2064849295}
   - component: {fileID: 2064849298}
+  - component: {fileID: 2064849299}
   m_Layer: 5
   m_Name: Game UI
   m_TagString: Untagged
@@ -555,7 +556,7 @@ MonoBehaviour:
   remainingTime: 600
   inkomstenTime: 0
   tijdTussenInkomst: 5
-  isGamePaused: 0
+  isGamePaused: 1
 --- !u!114 &2064849297
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -591,8 +592,52 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8aff9b631b6555b4ab9d536cb01ad974, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AIUpgradesDisplay
-  uxmlAsset: {fileID: 9197481963319205126, guid: d6e411606a7364f478d9020247fe6f6f, type: 3}
+  bedrijfsinformatie: {fileID: 11400000, guid: 2462c9d1205c2da4b93a8d5e006b12f6, type: 2}
   AIUpgrades: {fileID: 11400000, guid: d8b596e4a07d57e4ba5154767b924386, type: 2}
+  uxmlAsset: {fileID: 9197481963319205126, guid: d6e411606a7364f478d9020247fe6f6f, type: 3}
+--- !u!114 &2064849299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2064849292}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b478fe9281e7843488729621414f776d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KoopCheck
+  AIUpgrades: {fileID: 11400000, guid: d8b596e4a07d57e4ba5154767b924386, type: 2}
+  pathUpgrades:
+  - Upgrades:
+    - upgrade: {fileID: 11400000, guid: 3171190b31fcd6542b464d04656c8daf, type: 2}
+    - upgrade: {fileID: 11400000, guid: bce1e933b2d726e41a2945a807fb04ae, type: 2}
+    - upgrade: {fileID: 11400000, guid: a2b1eab96f6a22e43b1d431305d84af7, type: 2}
+    - upgrade: {fileID: 11400000, guid: f1b8efff97b2ee9469a69024c8742960, type: 2}
+    - upgrade: {fileID: 11400000, guid: 1d54c6b079b3c424da0d2312e4bdef7e, type: 2}
+    - upgrade: {fileID: 11400000, guid: 30b023fff38171d4ab1d7920d26f5caa, type: 2}
+  - Upgrades:
+    - upgrade: {fileID: 11400000, guid: 3171190b31fcd6542b464d04656c8daf, type: 2}
+    - upgrade: {fileID: 11400000, guid: e8d0c1002aad97c408c4108c852e7f1b, type: 2}
+    - upgrade: {fileID: 11400000, guid: 2cf9e39e6553fc345a0c2a07182e4d8d, type: 2}
+    - upgrade: {fileID: 11400000, guid: 74124c64375ad2a489f6727d5073b06a, type: 2}
+    - upgrade: {fileID: 11400000, guid: 78a23aa0fe34b2245bea30bbb121dbee, type: 2}
+    - upgrade: {fileID: 11400000, guid: ea5d7253700ed934c82607ac2d18d4de, type: 2}
+  - Upgrades:
+    - upgrade: {fileID: 11400000, guid: 3171190b31fcd6542b464d04656c8daf, type: 2}
+    - upgrade: {fileID: 11400000, guid: 71a6b94fe089d5c4a8092cbe81bb3b96, type: 2}
+    - upgrade: {fileID: 11400000, guid: bc658bed5d068844a8212713ac906773, type: 2}
+    - upgrade: {fileID: 11400000, guid: 12163670a4665ce40876d1b4fc32a882, type: 2}
+    - upgrade: {fileID: 11400000, guid: ad1501abc558ff448a96cf8a894a1593, type: 2}
+    - upgrade: {fileID: 11400000, guid: 70a3a6975a85fe44a9963d4ce1c74e50, type: 2}
+  - Upgrades:
+    - upgrade: {fileID: 11400000, guid: 3171190b31fcd6542b464d04656c8daf, type: 2}
+    - upgrade: {fileID: 11400000, guid: 9a2c650b381aea4408b051041e95795c, type: 2}
+    - upgrade: {fileID: 11400000, guid: 0e0b57b5cd9328b4ebeadbd6e8f46ee6, type: 2}
+    - upgrade: {fileID: 11400000, guid: d977474e0e6262446af7e751cc14c64c, type: 2}
+    - upgrade: {fileID: 11400000, guid: 5064a907b7400a44db179a5ea6c9ae0b, type: 2}
+    - upgrade: {fileID: 11400000, guid: 03d5f62c0e957c143be8cac46ba60491, type: 2}
+  uniqueUpgrades: []
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

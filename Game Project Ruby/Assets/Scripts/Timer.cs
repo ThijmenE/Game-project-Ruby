@@ -72,6 +72,7 @@ public class Timer : MonoBehaviour
             int inkomsten = bedrijfsinformatie.aantalKlanten * bedrijfsinformatie.kostenKlanten;
             AIUpgrades.inkomstenPerDag = inkomsten;
             AIUpgrades.geld += inkomsten;
+            AIUpgrades.waardeBedrijf += inkomsten;
         }
     }
 }
