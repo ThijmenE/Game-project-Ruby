@@ -4,7 +4,7 @@ using UnityEngine.UIElements;
 
 public class Timer : MonoBehaviour
 {
-    
+
     public Bedrijfsinformatie bedrijfsinformatie;
     public AIUpgrades AIUpgrades;
     [SerializeField] private float remainingTime;
@@ -27,6 +27,7 @@ public class Timer : MonoBehaviour
             Debug.LogError("Label 'timer-label' niet gevonden! Controleer de naam in UI Builder.");
         }
     }
+
     private void Update()
     {
         if (!isGamePaused)

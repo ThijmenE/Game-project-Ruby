@@ -10,13 +10,16 @@ public class UISwitch : MonoBehaviour
     private VisualElement upgradeTree;
     private VisualElement bedrijfsinformatieMenu;
     private VisualElement gameuiMenu;
+    private Timer timer;
 
     private void Start()
     {
         var gameMenuDocument = GetComponent<UIDocument>();
-        if (gameMenuDocument == null || bedrijfsinformatieDocument == null || upgradeTreeDocument == null || GameUIDocument == null)
+        timer = GetComponent<Timer>();
+
+        if (gameMenuDocument == null || bedrijfsinformatieDocument == null || upgradeTreeDocument == null || GameUIDocument == null || timer == null)
         {
-            Debug.LogError("UISwitch heeft het Game Menu en beide UI Documents nodig.", this);
+            Debug.LogError("UISwitch heeft het Game Menu, beide UI Documents en een Timer-component nodig.", this);
             enabled = false;
             return;
         }
@@ -50,6 +53,8 @@ public class UISwitch : MonoBehaviour
         upgradeTree.style.display = DisplayStyle.None;
         bedrijfsinformatieMenu.style.display = DisplayStyle.Flex;
         gameuiMenu.style.display = DisplayStyle.None;
+
+        timer.isGamePaused = true;
     }
 
     private void OpenAIUpgradeMenu()
@@ -57,5 +62,7 @@ public class UISwitch : MonoBehaviour
         bedrijfsinformatieMenu.style.display = DisplayStyle.None;
         upgradeTree.style.display = DisplayStyle.Flex;
         gameuiMenu.style.display = DisplayStyle.Flex;
+    
+        timer.isGamePaused = false;
     }
 }

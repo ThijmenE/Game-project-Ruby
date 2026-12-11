@@ -556,7 +556,7 @@ MonoBehaviour:
   remainingTime: 600
   inkomstenTime: 0
   tijdTussenInkomst: 5
-  isGamePaused: 1
+  isGamePaused: 0
 --- !u!114 &2064849297
 MonoBehaviour:
   m_ObjectHideFlags: 0
