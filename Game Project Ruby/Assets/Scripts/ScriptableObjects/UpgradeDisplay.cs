@@ -1,8 +1,11 @@
+using System;
 using UnityEngine;
 using UnityEngine.UIElements;
 
 public class UpgradeDisplay : MonoBehaviour
 {
+    public event Action<Upgrade> UpgradePurchased;
+
     [System.Serializable]
     public struct UpgradeKnop
     {
@@ -97,6 +100,7 @@ public class UpgradeDisplay : MonoBehaviour
             AIUpgrades.geld -= upgrade.prijs;
             upgrade.gekocht = true;
             UpdateUpgradePrijs();
+            UpgradePurchased?.Invoke(upgrade);
         }
         else if (upgrade.gekocht == true)
         {

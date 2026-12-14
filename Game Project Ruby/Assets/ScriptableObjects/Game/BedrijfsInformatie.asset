@@ -15,5 +15,5 @@ MonoBehaviour:
   aantalKlanten: 5
   kostenKlanten: 5
   aantalMedewerkers: 1
-  kostenMedewerkers: 0
+  kostenMedewerkers: 5
   klantenPerMedewerker: 3
