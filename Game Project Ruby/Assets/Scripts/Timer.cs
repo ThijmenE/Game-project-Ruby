@@ -14,6 +14,7 @@ public class Timer : MonoBehaviour
     private Label timerLabel;
 
     public bool isGamePaused;
+    private int inkomsten;
 
     private void Awake()
     {
@@ -34,6 +35,9 @@ public class Timer : MonoBehaviour
         {
             MainTimer();
             InkomstTimer();
+            
+            inkomsten = bedrijfsinformatie.aantalKlanten * bedrijfsinformatie.kostenKlanten - bedrijfsinformatie.aantalMedewerkers * bedrijfsinformatie.kostenMedewerkers;
+            AIUpgrades.inkomstenPerDag = inkomsten;
         }
     }
 
@@ -70,10 +74,8 @@ public class Timer : MonoBehaviour
         {
             inkomstenTime = tijdTussenInkomst;
 
-            int inkomsten = bedrijfsinformatie.aantalKlanten * bedrijfsinformatie.kostenKlanten;
-            AIUpgrades.inkomstenPerDag = inkomsten;
             AIUpgrades.geld += inkomsten;
-            AIUpgrades.waardeBedrijf += inkomsten;
+            AIUpgrades.waardeBedrijf += bedrijfsinformatie.aantalKlanten * bedrijfsinformatie.kostenKlanten;
         }
     }
 }
