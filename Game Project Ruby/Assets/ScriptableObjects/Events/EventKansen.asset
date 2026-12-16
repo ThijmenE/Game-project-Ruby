@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49fdda0020b6be748b05b40a8d543e2a, type: 3}
+  m_Name: EventKansen
+  m_EditorClassIdentifier: Assembly-CSharp::EventKansen
+  kansGoedAI: 10
+  kansGoedAlgemeen: 10
+  kansNeutraalAI: 10
+  kansNeutraalAlgemeen: 10
+  kansSlechtAI: 10
+  kansSlechtAlgemeen: 10
+  kansGoed: 20
+  kansNeutraal: 20
+  kansSlecht: 20
+  totaal: 60
