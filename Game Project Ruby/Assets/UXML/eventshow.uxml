@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UXML/label.uss?fileID=7433441132597879392&amp;guid=a7b92a4a841c72e4d861349a64a932e2&amp;type=3#label"/>
+    <ui:VisualElement name="Wrapper" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.55);">
+        <ui:Label text="&#10;Event" style="position: absolute; top: 17.5%; justify-content: center; align-self: center; align-content: center; width: 55%; height: 65%; background-color: rgb(255, 255, 255); font-size: 48px; -unity-text-align: upper-center; -unity-font-style: normal;"/>
+        <ui:Button text="Continue" name="ContinueButton" class="button" style="font-size: 24px; position: absolute; justify-content: center; align-self: center; align-content: center; width: 12%; height: 10%; top: 65%;"/>
+    </ui:VisualElement>
+</ui:UXML>

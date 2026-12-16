@@ -4,14 +4,17 @@ using UnityEngine.UIElements;
 
 public class Timer : MonoBehaviour
 {
-
+    public UIDocument eventsDocument;
+    private VisualElement eventshow;
     public Bedrijfsinformatie bedrijfsinformatie;
     public AIUpgrades AIUpgrades;
     [SerializeField] private float remainingTime;
     [SerializeField] private float inkomstenTime;
+    [SerializeField] private float tijdTussenEvents = 15f;
     public float tijdTussenInkomst = 15f;
 
     private Label timerLabel;
+    private Button continueButton;
 
     public bool isGamePaused;
     private int inkomsten;
@@ -19,6 +22,8 @@ public class Timer : MonoBehaviour
     private void Awake()
     {
         var uiDoc = GetComponent<UIDocument>();
+        var root = GetComponent<UIDocument>().rootVisualElement;
+        eventshow = uiDoc.rootVisualElement.Q<VisualElement>("event-show");
         inkomstenTime = tijdTussenInkomst;
 
         timerLabel = uiDoc.rootVisualElement.Q<Label>("timer-label");
@@ -35,6 +40,7 @@ public class Timer : MonoBehaviour
         {
             MainTimer();
             InkomstTimer();
+            eventOnScreen();
             
             inkomsten = bedrijfsinformatie.aantalKlanten * bedrijfsinformatie.kostenKlanten - bedrijfsinformatie.aantalMedewerkers * bedrijfsinformatie.kostenMedewerkers;
             AIUpgrades.inkomstenPerDag = inkomsten;
@@ -77,5 +83,43 @@ public class Timer : MonoBehaviour
             AIUpgrades.geld += inkomsten;
             AIUpgrades.waardeBedrijf += bedrijfsinformatie.aantalKlanten * bedrijfsinformatie.kostenKlanten;
         }
+    }
+
+    private void eventOnScreen()
+    {
+        if (tijdTussenEvents <= 0)
+        {
+            Debug.LogError("Tijd Tussen Events must be greater than zero.", this);
+            return;
+        }
+
+        tijdTussenEvents -= Time.deltaTime;
+        if (tijdTussenEvents <= 0)
+        {
+            tijdTussenEvents = 15f;
+            setUIVisible();
+        }
+    }
+
+    public void setUIVisible()
+    {
+        eventsDocument.enabled = true;
+        isGamePaused = true;
+
+        continueButton = eventsDocument.rootVisualElement.Q<Button>("ContinueButton");
+        if (continueButton != null)
+        {
+            continueButton.clicked -= ContinueGame;
+        }
+        else
+        {
+            Debug.LogError("Button 'ContinueButton' niet gevonden in Events UIDocument.", this);
+        }
+    }
+
+    private void ContinueGame()
+    {
+        eventsDocument.enabled = false;
+        isGamePaused = false;
     }
 }
