@@ -110,6 +110,7 @@ public class Timer : MonoBehaviour
         if (continueButton != null)
         {
             continueButton.clicked -= ContinueGame;
+            continueButton.clicked += ContinueGame;
         }
         else
         {
