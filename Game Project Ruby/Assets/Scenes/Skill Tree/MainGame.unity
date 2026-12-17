@@ -259,6 +259,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EventKansenDisplay
   eventKansen: {fileID: 11400000, guid: 4160fbdd96ddcf34995b952822b557a7, type: 2}
   uxmlAsset: {fileID: 9197481963319205126, guid: 7ed147aed623ee8408925426a8a9c2ee, type: 3}
+  aIUpgrades: {fileID: 11400000, guid: d8b596e4a07d57e4ba5154767b924386, type: 2}
 --- !u!1 &572026372
 GameObject:
   m_ObjectHideFlags: 0

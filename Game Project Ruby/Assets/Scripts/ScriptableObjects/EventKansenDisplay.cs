@@ -16,12 +16,15 @@ public class EventKansenDisplay : MonoBehaviour
     private Label kansGoed;
     private Label kansNeutraal;
     private Label kansSlecht;
+    public AIUpgrades aIUpgrades;
+    private Label bedrijfsWaarde;
 
 
     private void Awake()
     {
         VisualElement EventInformatie = GetComponent<UIDocument>().rootVisualElement;
         VisualElement EventStats = GetComponent<UIDocument>().rootVisualElement;
+        VisualElement BedrijfsInformatie = GetComponent<UIDocument>().rootVisualElement;
         
         kansGoedAI = EventInformatie.Q<Label>("EventGoedAI");
         kansGoedAlgemeen = EventInformatie.Q<Label>("EventGoedAlgemeen");
@@ -32,6 +35,7 @@ public class EventKansenDisplay : MonoBehaviour
         kansGoed = EventStats.Q<Label>("EventGoed");
         kansNeutraal = EventStats.Q<Label>("EventNeutraal");
         kansSlecht = EventStats.Q<Label>("EventSlecht");
+        bedrijfsWaarde = BedrijfsInformatie.Q<Label>("WaardeBedrijf");
 
         eventKansen.kansGoedAI = 10f;
         eventKansen.kansGoedAlgemeen = 10f;
@@ -58,5 +62,8 @@ public class EventKansenDisplay : MonoBehaviour
         kansGoed.text = (eventKansen.kansGoed / eventKansen.totaal * 100f).ToString("F1") + "% kans voor goed event";
         kansNeutraal.text = (eventKansen.kansNeutraal / eventKansen.totaal * 100f).ToString("F1") + "% kans voor neutraal event";
         kansSlecht.text = (eventKansen.kansSlecht / eventKansen.totaal * 100f).ToString("F1") + "% kans voor slecht event";
+
+        
+        bedrijfsWaarde.text = "Waarde bedrijf: " + aIUpgrades.waardeBedrijf.ToString();
     }
 }
