@@ -8,6 +8,7 @@ namespace UI
     {
         [SerializeField] private VisualTreeAsset settingsUxml;
         [SerializeField] private AudioSource backgroundMusic;
+        public Bedrijfsinformatie bedrijfsinformatie;
 
         private VisualElement mainMenu;
         private VisualElement settingsMenu;
@@ -64,6 +65,8 @@ namespace UI
                     PlayerPrefs.SetFloat("musicVolume", evt.newValue);
                 });
             }
+
+            bedrijfsinformatie.bedrijfsNaam = "Bedrijf B.V.";
         }
 
         private void OpenMainGameScene()
